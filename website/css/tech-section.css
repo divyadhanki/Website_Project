@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  background: #fafafa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SECTION SIZE REDUCED */
+.tech-section {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #f1f3f8;
+  border-radius: 24px;
+  border: 1px solid #5b7cff;
+  text-align: center;
+}
+
+.tech-section h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.tech-section p {
+  font-size: 13px;
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: #555;
+  line-height: 15px;
+}
+
+/* SLIDER */
+.slider-wrapper {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.tech-slider {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.track {
+  display: flex;
+  gap: 18px;
+}
+
+/* CARD SMALLER */
+.tech-card {
+  width: 95px;
+  height: 95px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tech-card img {
+  width: 38px;
+  height: 38px;
+  margin-bottom: 6px;
+}
+
+.tech-card span {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ANIMATIONS */
+.slide-right {
+  animation: slideRight 30s linear infinite;
+}
+
+.slide-left {
+  animation: slideLeft 20s linear infinite;
+}
+
+@keyframes slideRight {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/*media query */
+
+@media (max-width: 768px) {
+  /* Section spacing */
+  .tech-section {
+    margin: 20px 10px;
+    padding: 16px;
+  }
+
+  /* Heading & text */
+  .tech-section h2 {
+    font-size: 20px;
+  }
+
+  .tech-section p {
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+  }
+
+  /* Slider spacing */
+  .slider-wrapper {
+    gap: 14px;
+  }
+
+  .track {
+    gap: 14px;
+  }
+
+  /* Card size slightly smaller */
+  .tech-card {
+    width: 80px;
+    height: 80px;
+    border-radius: 14px;
+  }
+
+  .tech-card img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .tech-card span {
+    font-size: 12px;
+  }
+}

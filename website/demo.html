@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <style>
+      .body{
+        background-color: #fafafa;
+
+      }
+      .tech-section{
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+        background: rgb(228, 237, 240);
+        text-align: center;
+        border-radius: 25px;
+        border: 1px solid rgb(116, 200, 228);
+      }
+      .tech-section h3{
+        font-size: 25px;
+        margin-bottom: 15px;
+      }
+      .tech-section p{
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 1.7;
+        margin-bottom: 20px;
+      }
+      .slider-wrapper{
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        gap: 10px;
+      }
+      .tech-slider{
+        display: flex;
+        width: max-content;
+        will-change: transform;
+      }
+      .track{
+        display: flex;
+        gap:18px;
+      }
+      .tech-card{
+        height: 90px;
+        width: 90px;
+        background-color: #ffff;
+        border-radius: 14px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .tech-card img{
+        height: 40px;
+        width: 40px;
+        margin-bottom: 6px;
+      }
+      .slide-right{
+        animation: slideRight 30s linear infinite;
+      }
+      .slide-left{
+        animation: slideLeft 20s  linear infinite;
+      }
+      @keyframes slideRight{
+        from{
+          transform:translateX(0%);
+        }
+        to{
+          transform:translateX(-50%);
+        }
+      }
+      @keyframes slideLeft {
+        from{
+          transform: translateX(-50%);
+        }
+        to{
+          transform: translateX(0%);
+        }
+        
+      }
+
+
+    </style>
+    <body>
+     <div class="tech-section">
+      <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis, provident nobis itaque aliquam sapiente tenetur minus quam expedita impedit repudiandae odio.</p>
+     <div class="slider-wrapper">
+      <div class="tech-slider">
+       <div class="track slide-right">
+         <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+       </div>
+      </div>
+      <div class="tech-slider">
+        <div class="track slide-left">
+           <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+          <div class="tech-card">
+          <img src="./img/telwind.png" alt="">
+          <span>telwind</span>
+         </div>
+        </div>
+      </div>
+     </div>
+      
+    
+    </div>
+ </body>
+</html>
